@@ -88,19 +88,21 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Depositphotos Agentic Access](https://apis.io/agentic-access/depositphotos/depositphotos-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (4)
 
 The data models the API reads and writes.
 
 - [APIResponse](https://apis.io/schemas/depositphotos/api-response/)
+- [BaseResponse](https://apis.io/schemas/depositphotos/depositphotos-base-response/)
 - [MediaItem](https://apis.io/schemas/depositphotos/media-item/)
 - [SearchRequest](https://apis.io/schemas/depositphotos/search-request/)
 
-#### JSON-LD (1)
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [Depositphotos Context](https://apis.io/jsonld/depositphotos/depositphotos/)
+- [Depositphotos Context](https://apis.io/jsonld/depositphotos/depositphotos-context/)
 
 #### Examples (3)
 
@@ -116,11 +118,12 @@ Postman and Open Collection request collections.
 
 - [Depositphotos Enterprise Authentication API](https://apis.io/collections/depositphotos/open-depositphotos-authentication-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Depositphotos — jsonschema rules](https://apis.io/rules/depositphotos/depositphotos-jsonschema-spectral-rules/)
+- [Depositphotos API Rules](https://apis.io/rules/depositphotos/depositphotos-rules/)
 
 #### Security (2)
 
@@ -154,23 +157,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://depositphotos.com)
 - [Documentation](https://api.depositphotos.com/doc/)
 - [Pricing](https://depositphotos.com/api-plans.html)
+- [Sign up](https://depositphotos.com/signup.html?backURL=%2F)
 - [Blog](https://blog.depositphotos.com)
+- [Privacy policy](https://depositphotos.com/privacy-policy.html)
 - [Status](https://depositphotos.com/status)
 
 ## API Evangelist rating
 
-**Kin Score 31.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 31.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 48.7 |
+| Discoverability | 73.2 |
+| Contract quality | 55.0 |
 | Contract governance | 9.8 |
-| Operational transparency | 28.9 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 18.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -186,15 +191,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.5** — AI & Biometrics
+**Regulatory alignment 10.0** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/depositphotos/](https://apis.io/providers/depositphotos/).
 
